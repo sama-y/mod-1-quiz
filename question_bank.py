@@ -403,7 +403,7 @@ questions = [{"question":"What is the sybol used to denote a list?", "a":"[]", "
 "b": "x is greater than or equal to y",
 "c": "SyntaxError",
 "d": "Indentation Error",
-"answer": "d - IndentationError",
+"answer": "d",
 "explanation": "The code is missing the required indentation."
 },
 {
@@ -412,7 +412,7 @@ questions = [{"question":"What is the sybol used to denote a list?", "a":"[]", "
 "b": "x is less than or equal to y",
 "c": "SyntaxError",
 "d": "TypeError",
-"answer": "c - SyntaxError",
+"answer": "c",
 "explanation": "The if statement is missing a colon at the end."
 },
 {
@@ -421,7 +421,7 @@ questions = [{"question":"What is the sybol used to denote a list?", "a":"[]", "
 "b": "1 to 10",
 "c": "1 to 9",
 "d": "SyntaxError",
-"answer": "d - SyntaxError",
+"answer": "d",
 "explanation": "The for loop is missing a colon at the end of the line."
 },
 {
@@ -430,7 +430,7 @@ questions = [{"question":"What is the sybol used to denote a list?", "a":"[]", "
 "b": "2",
 "c": "3",
 "d": "IndexError",
-"answer": "d - IndexError",
+"answer": "d",
 "explanation": "Index 3 is out of range for the list, which only has elements at indexes 0, 1, and 2."
 },
 {
@@ -439,7 +439,7 @@ questions = [{"question":"What is the sybol used to denote a list?", "a":"[]", "
 "b": "(1, 4, 3)",
 "c": "TypeError",
 "d": "SyntaxError",
-"answer": "c - TypeError",
+"answer": "c",
 "explanation": "Tuples are immutable, so you can't assign a new value to an element of a tuple."
 },
 {
@@ -448,7 +448,7 @@ questions = [{"question":"What is the sybol used to denote a list?", "a":"[]", "
 "b": "None",
 "c": "0",
 "d": "SyntaxError",
-"answer": "a - KeyError",
+"answer": "a",
 "explanation": "There is no key 'd' in the dictionary, so trying to access it raises a KeyError."
 },
 {
@@ -457,7 +457,7 @@ questions = [{"question":"What is the sybol used to denote a list?", "a":"[]", "
 "b": "'510'",
 "c": "TypeError",
 "d": "ValueError",
-"answer": "c - TypeError",
+"answer": "c",
 "explanation": "You can't add a string to an integer, so trying to add 5 and '10' raises a TypeError."
 },
 ]
