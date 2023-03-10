@@ -397,4 +397,67 @@ questions = [{"question":"What is the sybol used to denote a list?", "a":"[]", "
 "answer": "c",
 "explanation": "The 'pwd' command is used to display the current working directory in the terminal."
 },
+{
+"question": "What is the output of the following code? \nx=5\ny=10\nif x < y:\n print('x is less than y')\nelse:\nprint('x os greater than or equal to y')",
+"a": "x is less than y",
+"b": "x is greater than or equal to y",
+"c": "SyntaxError",
+"d": "Indentation Error",
+"answer": "d - IndentationError",
+"explanation": "The code is missing the required indentation."
+},
+{
+"question": "What is wrong with the following code?\n\nx = 5\ny = 10\nif x > y\n    print('x is greater than y')\nelse:\n    print('x is less than or equal to y')",
+"a": "x is greater than y",
+"b": "x is less than or equal to y",
+"c": "SyntaxError",
+"d": "TypeError",
+"answer": "c - SyntaxError",
+"explanation": "The if statement is missing a colon at the end."
+},
+{
+"question": "What is wrong with the following code?\n\nfor i in range(10)\n    print(i)",
+"a": "0 to 9",
+"b": "1 to 10",
+"c": "1 to 9",
+"d": "SyntaxError",
+"answer": "d - SyntaxError",
+"explanation": "The for loop is missing a colon at the end of the line."
+},
+{
+"question": "What is the result of the following code?\n\nmy_list = [1, 2, 3]\nprint(my_list[3])",
+"a": "1",
+"b": "2",
+"c": "3",
+"d": "IndexError",
+"answer": "d - IndexError",
+"explanation": "Index 3 is out of range for the list, which only has elements at indexes 0, 1, and 2."
+},
+{
+"question": "What is wrong with the following code?\n\nmy_tuple = (1, 2, 3)\nmy_tuple[1] = 4\nprint(my_tuple)",
+"a": "(1, 2, 3)",
+"b": "(1, 4, 3)",
+"c": "TypeError",
+"d": "SyntaxError",
+"answer": "c - TypeError",
+"explanation": "Tuples are immutable, so you can't assign a new value to an element of a tuple."
+},
+{
+"question": "What is the result of the following code?\n\nmy_dict = {'a': 1, 'b': 2, 'c': 3}\nprint(my_dict['d'])",
+"a": "KeyError",
+"b": "None",
+"c": "0",
+"d": "SyntaxError",
+"answer": "a - KeyError",
+"explanation": "There is no key 'd' in the dictionary, so trying to access it raises a KeyError."
+},
+{
+"question": "What is wrong with the following code?\n\ndef add_numbers(x, y):\n    return x + y\n\nresult = add_numbers(5, '10')\nprint(result)",
+"a": "15",
+"b": "'510'",
+"c": "TypeError",
+"d": "ValueError",
+"answer": "c - TypeError",
+"explanation": "You can't add a string to an integer, so trying to add 5 and '10' raises a TypeError."
+},
 ]
