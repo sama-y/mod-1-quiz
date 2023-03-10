@@ -1,10 +1,5 @@
 import random
-
-
-questions = [{"question":"What is the sybol used to denote a list?", "a":"[]", "b": "{}", "c": "^^", "d": "{%%}", "answer": "a", "explanation": "[] is the symbol that signifies a list" },
-             {"question":"What is the sybol used to denote a dictionary?", "a":"[]", "b": "{}", "c": "^^", "d": "{%%}", "answer": "b", "explanation": "{} is the symbol that signifies a dictionary" }]
-score= 0
-total_questions = 0
+from question_bank import questions
 
 def play(total_questions):
     if total_questions == 0:
@@ -49,7 +44,3 @@ def game(total_questions, score):
                 exit()
             else:
                 play(total_questions)
-
-
-game(total_questions, score)
-
