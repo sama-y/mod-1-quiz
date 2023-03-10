@@ -65,15 +65,6 @@ questions = [{"question":"What is the sybol used to denote a list?", "a":"[]", "
 "explanation": "In Python, classes are defined using the 'class' keyword, followed by the name of the class and a colon. The body of the class is indented under the declaration. The correct syntax is therefore 'class MyClass():'."
 },
 {
-"question": "What is the difference between 'range' and 'xrange' in Python 2?",
-"a": "There is no difference - they are two different names for the same function",
-"b": "range returns a list, while xrange returns a generator object",
-"c": "xrange is only available in Python 3, while range is used in Python 2",
-"d": "range is only used for integer arguments, while xrange can be used with floats",
-"answer": "b",
-"explanation": "In Python 2, 'range' returns a list of integers, while 'xrange' returns a generator object that generates the integers on-the-fly as they are needed. This can be more memory-efficient when working with large ranges."
-},
-{
 "question": "What is the result of the following Python code?\n\nmy_dict = {'a': 1, 'b': 2, 'c': 3}\nprint(my_dict['d'])",
 "a": "1",
 "b": "2",
