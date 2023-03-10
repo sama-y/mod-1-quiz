@@ -11,7 +11,7 @@ def play(total_questions):
             print("You should really practice...")
             exit()
     else:
-        response = input("Carry on?; y/n  ")
+        response = input("Carry on?; y/n\n  ")
         if response == "y":
             return True
         else:
