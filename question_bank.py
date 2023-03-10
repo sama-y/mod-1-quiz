@@ -397,4 +397,49 @@ questions = [{"question":"What is the sybol used to denote a list?", "a":"[]", "
 "answer": "c",
 "explanation": "The 'pwd' command is used to display the current working directory in the terminal."
 },
+{
+"question": "What is the output of the following Python code?\nx = 5\ny = 2\nprint(x + y)",
+"a": "7",
+"b": "10",
+"c": "52",
+"d": "None of the above",
+"answer": "a",
+"explanation": "The output of this code is 7. The variables x and y are both integers, and the '+' operator adds them together. Therefore, x + y is equal to 7."
+},
+{
+"question": "What is the output of the following Python code?\nx = 2\ny = 3\nif x < y:\n  print('x is less than y')",
+"a": "x is less than y",
+"b": "y is less than x",
+"c": "x is equal to y",
+"d": "None of the above",
+"answer": "a",
+"explanation": "The output of this code is 'x is less than y'. This is because the if statement checks if the condition x < y is true, which it is. Therefore, the code inside the if statement is executed, which is to print 'x is less than y'."
+},
+{
+"question": "What is the output of the following Python code?\nx = 10\nwhile x > 0:\n  print(x)\n  x -= 2",
+"a": "10 8 6 4 2 0",
+"b": "10 8 6 4 2",
+"c": "9 7 5 3 1",
+"d": "9 7 5 3 1 0",
+"answer": "b",
+"explanation": "The 'while' loop in Python repeats a block of code as long as a certain condition is true. In this case, the condition is that x is greater than 0. The code inside the loop prints the current value of x and then subtracts 2 from it. So, the output will be 10, 8, 6, 4, 2."
+},
+{
+"question": "What is the output of the following Python code?\nx = [1, 2, 3]\nprint(x[1])",
+"a": "1",
+"b": "2",
+"c": "3",
+"d": "None of the above",
+"answer": "b",
+"explanation": "The output of this code is 2. This is because x is a list of three elements, and the expression x[1] retrieves the second element in the list (lists are zero-indexed in Python). Therefore, x[1] is equal to 2."
+},
+{
+"question": "What is the output of the following Python code?\nx = [1, 2, 3]\nx.append(4)\nprint(x)",
+"a": "[1, 2, 3, 4]",
+"b": "[4, 3, 2, 1]",
+"c": "[1, 2, 3]",
+"d": "None of the above",
+"answer": "a",
+"explanation": "The output of this code is [1, 2, 3, 4]. This is because the list x is modified using the 'append' method to add the element 4 to the list."
+}
 ]
