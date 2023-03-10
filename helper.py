@@ -5,14 +5,15 @@ def play(total_questions):
     if total_questions == 0:
         response = input("Are you ready to play y/n:  ")
         if response == "y":
-            print("Ok, lets go!")
+            print("Ok, lets go!\n")
             return True
         else:
             print("You should really practice...")
             exit()
     else:
-        response = input("Carry on?; y/n\n  ")
+        response = input("Carry on?; y/n  ")
         if response == "y":
+            print("\n")
             return True
         else:
             exit()
